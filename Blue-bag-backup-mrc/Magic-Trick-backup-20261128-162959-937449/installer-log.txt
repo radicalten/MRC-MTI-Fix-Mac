@@ -1,0 +1,395 @@
+Magic Trick Installer 1.0.0-beta.18 on darwin
+Started 2026-11-28T16:29:59
+Device versions: {"mcu": "v0.13.4", "fpga": "18.8", "chromatic": "v4.2"}
+openFPGALoader v1.1.1
+Bus device vid:pid       probe_type manufacturer serial   product
+001 002    0x33aa:0x0120 gwu2x      GOWINSEMI    00010000 GWU2X
+User requested: 6000000 real frequency is 6000000
+index 0:
+	idcode 0x1281b
+	manufacturer Gowin
+	family GW5A
+	model  GW5A-25
+	irlength 8
+Backing up the 4 MiB MCU flash. Keep USB and power connected.
+Connecting.....
+Detecting chip type... ESP32
+Uploading stub...
+Running stub...
+Stub running...
+Read 2% of the MCU flash.
+Read 3% of the MCU flash.
+Read 5% of the MCU flash.
+Read 6% of the MCU flash.
+Read 8% of the MCU flash.
+Read 9% of the MCU flash.
+Read 11% of the MCU flash.
+Read 12% of the MCU flash.
+Read 14% of the MCU flash.
+Read 16% of the MCU flash.
+Read 17% of the MCU flash.
+Read 19% of the MCU flash.
+Read 20% of the MCU flash.
+Read 22% of the MCU flash.
+Read 23% of the MCU flash.
+Read 25% of the MCU flash.
+Read 27% of the MCU flash.
+Read 28% of the MCU flash.
+Read 30% of the MCU flash.
+Read 31% of the MCU flash.
+Read 33% of the MCU flash.
+Read 34% of the MCU flash.
+Read 36% of the MCU flash.
+Read 38% of the MCU flash.
+Read 39% of the MCU flash.
+Read 41% of the MCU flash.
+Read 42% of the MCU flash.
+Read 44% of the MCU flash.
+Read 45% of the MCU flash.
+Read 47% of the MCU flash.
+Read 48% of the MCU flash.
+Read 50% of the MCU flash.
+Read 52% of the MCU flash.
+Read 53% of the MCU flash.
+Read 55% of the MCU flash.
+Read 56% of the MCU flash.
+Read 58% of the MCU flash.
+Read 59% of the MCU flash.
+Read 61% of the MCU flash.
+Read 62% of the MCU flash.
+Read 64% of the MCU flash.
+Read 66% of the MCU flash.
+Read 67% of the MCU flash.
+Read 69% of the MCU flash.
+Read 70% of the MCU flash.
+Read 72% of the MCU flash.
+Read 73% of the MCU flash.
+Read 75% of the MCU flash.
+Read 77% of the MCU flash.
+Read 78% of the MCU flash.
+Read 80% of the MCU flash.
+Read 81% of the MCU flash.
+Read 83% of the MCU flash.
+Read 84% of the MCU flash.
+Read 86% of the MCU flash.
+Read 88% of the MCU flash.
+Read 89% of the MCU flash.
+Read 91% of the MCU flash.
+Read 92% of the MCU flash.
+Read 94% of the MCU flash.
+Read 95% of the MCU flash.
+Read 97% of the MCU flash.
+Read 98% of the MCU flash.
+Read 100% of the MCU flash.
+Hard resetting via RTS pin...
+esptool.py v4.13.0
+Serial port /dev/cu.usbmodem0123456783
+Connecting......
+Chip is ESP32-U4WDH (revision v3.1)
+Features: WiFi, BT, Dual Core, 240MHz, Embedded Flash, VRef calibration in efuse, Coding Scheme None
+Crystal is 40MHz
+MAC: 2c:bc:bb:e1:6a:a8
+Uploading stub...
+Running stub...
+Stub running...
+Configuring flash size...
+Verifying 0x400000 (4194304) bytes @ 0x00000000 in flash against /Users/me/Documents/ModRetro-M64-Chromatic/Blue-bag-backup-mrc/Magic-Trick-backup-20261128-162959-937449/mcu-backup.bin...
+-- verify OK (digest matched)
+Hard resetting via RTS pin...
+Backup verified (stock layout, MCU 0.13.4).
+Writing the Magic Trick MCU application.
+esptool.py v4.13.0
+Serial port /dev/cu.usbmodem0123456783
+Connecting.....
+Chip is ESP32-U4WDH (revision v3.1)
+Features: WiFi, BT, Dual Core, 240MHz, Embedded Flash, VRef calibration in efuse, Coding Scheme None
+Crystal is 40MHz
+MAC: 2c:bc:bb:e1:6a:a8
+Uploading stub...
+Running stub...
+Stub running...
+Configuring flash size...
+Flash will be erased from 0x00260000 to 0x003ccfff...
+Compressed 1494576 bytes to 817270...
+Writing at 0x00260000... (2 %)
+Writing at 0x0026a8d0... (4 %)
+Writing at 0x002752bd... (6 %)
+Writing at 0x0027da59... (8 %)
+Writing at 0x00286353... (10 %)
+Writing at 0x0028c94e... (12 %)
+Writing at 0x002c92ff... (14 %)
+Writing at 0x002d16cb... (16 %)
+Writing at 0x002d6cfc... (18 %)
+Writing at 0x002dc2dc... (20 %)
+Writing at 0x002e13dc... (22 %)
+Writing at 0x002e65a3... (24 %)
+Writing at 0x002eb869... (26 %)
+Writing at 0x002f0b6a... (28 %)
+Writing at 0x002f5e5d... (30 %)
+Writing at 0x002fb4c0... (32 %)
+Writing at 0x00300bf9... (34 %)
+Writing at 0x00305f10... (36 %)
+Writing at 0x0030b834... (38 %)
+Writing at 0x00310a50... (40 %)
+Writing at 0x00315f20... (42 %)
+Writing at 0x0031b3c5... (44 %)
+Writing at 0x00320f50... (46 %)
+Writing at 0x003264e5... (48 %)
+Writing at 0x0032bda2... (50 %)
+Writing at 0x003313f0... (52 %)
+Writing at 0x00336a63... (54 %)
+Writing at 0x0033c20d... (56 %)
+Writing at 0x00341429... (58 %)
+Writing at 0x0034660f... (60 %)
+Writing at 0x0034bce8... (62 %)
+Writing at 0x00351496... (64 %)
+Writing at 0x00356857... (66 %)
+Writing at 0x0035bd7a... (68 %)
+Writing at 0x00361961... (70 %)
+Writing at 0x00366bdb... (72 %)
+Writing at 0x0036bdb3... (74 %)
+Writing at 0x00371276... (76 %)
+Writing at 0x00376499... (78 %)
+Writing at 0x0037b5d0... (80 %)
+Writing at 0x00380e85... (82 %)
+Writing at 0x0038662e... (84 %)
+Writing at 0x0038df94... (86 %)
+Writing at 0x00396856... (88 %)
+Writing at 0x0039d2e8... (90 %)
+Writing at 0x003a26c8... (92 %)
+Writing at 0x003a79dd... (94 %)
+Writing at 0x003bc85c... (96 %)
+Writing at 0x003c1e87... (98 %)
+Writing at 0x003c7795... (100 %)
+Wrote 1494576 bytes (817270 compressed) at 0x00260000 in 73.6 seconds (effective 162.4 kbit/s)...
+Hash of data verified.
+Leaving...
+Hard resetting via RTS pin...
+esptool.py v4.13.0
+Serial port /dev/cu.usbmodem0123456783
+Connecting.....
+Chip is ESP32-U4WDH (revision v3.1)
+Features: WiFi, BT, Dual Core, 240MHz, Embedded Flash, VRef calibration in efuse, Coding Scheme None
+Crystal is 40MHz
+MAC: 2c:bc:bb:e1:6a:a8
+Uploading stub...
+Running stub...
+Stub running...
+Configuring flash size...
+Verifying 0x16ce30 (1494576) bytes @ 0x00260000 in flash against /Applications/Magic-Trick-Installer.app/Contents/Frameworks/firmware/magic-trick-1.0.0-beta.12-mcu.bin...
+-- verify OK (digest matched)
+Hard resetting via RTS pin...
+Writing the Game Gear FPGA core. This can take several attempts; keep USB and power connected.
+FPGA write at 0x100000, attempt 1 of 12…
+write to flash
+User requested: 6000000 real frequency is 6000000
+Parse file Parse /Applications/Magic-Trick-Installer.app/Contents/Frameworks/firmware/magic-trick-game-gear.fs: 
+Done
+DONE
+User requested: 2500000 real frequency is 2500000
+after program flash: displayReadReg 70026020
+	   [ 5] Memory Erase
+	   [13] Done Final
+	   [14] Security Final
+	   [17] sspi_mode
+	[24:23] CPU Bus Width: no BWD pattern is detected
+	[26:25] Retry time sync pattern detect: no retry
+	   [28] OTP Reading Done
+	   [29] Init Done
+	   [30] Wakeup Done
+Erase SRAM DONE
+User requested: 10000000 real frequency is 10000000
+JEDEC ID: 0xef4016
+Detected: Winbond W25Q32 64 sectors size: 32Mb
+JEDEC ID: 0xef4016
+Detected: Winbond W25Q32 64 sectors size: 32Mb
+RDSR : 0x00
+WIP  : 0
+WEL  : 0
+BP   : 0
+TB   : 0
+SRWD : 0
+00100000 00000000 00000000 00
+start addr: 00100000, end_addr: 001f0000
+Done
+Done
+Verifying write (May take time)
+Done
+Writing the NES FPGA core. This can take several attempts; keep USB and power connected.
+FPGA write at 0x300000, attempt 1 of 12…
+write to flash
+User requested: 6000000 real frequency is 6000000
+Parse file Parse /Applications/Magic-Trick-Installer.app/Contents/Frameworks/firmware/magic-trick-nes.fs: 
+Done
+DONE
+User requested: 2500000 real frequency is 2500000
+after program flash: displayReadReg 36004660
+	   [ 5] Memory Erase
+	   [ 6] Preamble
+	   [ 9] auto_boot_1st_fail
+	   [10] Non-JTAG configuration is active
+	   [14] Security Final
+	[24:23] CPU Bus Width: no BWD pattern is detected
+	[26:25] Retry time sync pattern detect: no "sync pattern" is found after three times detection
+	   [28] OTP Reading Done
+	   [29] Init Done
+Erase SRAM DONE
+User requested: 10000000 real frequency is 10000000
+JEDEC ID: 0xef4016
+Detected: Winbond W25Q32 64 sectors size: 32Mb
+JEDEC ID: 0xef4016
+Detected: Winbond W25Q32 64 sectors size: 32Mb
+RDSR : 0x00
+WIP  : 0
+WEL  : 0
+BP   : 0
+TB   : 0
+SRWD : 0
+00300000 00000000 00000000 00
+start addr: 00300000, end_addr: 003f0000
+Done
+Done
+Verifying write (May take time)
+Done
+Writing the Atari Lynx FPGA core. This can take several attempts; keep USB and power connected.
+FPGA write at 0x200000, attempt 1 of 12…
+write to flash
+User requested: 6000000 real frequency is 6000000
+Parse file Parse /Applications/Magic-Trick-Installer.app/Contents/Frameworks/firmware/magic-trick-lynx.fs: 
+Done
+DONE
+User requested: 2500000 real frequency is 2500000
+after program flash: displayReadReg 36004660
+	   [ 5] Memory Erase
+	   [ 6] Preamble
+	   [ 9] auto_boot_1st_fail
+	   [10] Non-JTAG configuration is active
+	   [14] Security Final
+	[24:23] CPU Bus Width: no BWD pattern is detected
+	[26:25] Retry time sync pattern detect: no "sync pattern" is found after three times detection
+	   [28] OTP Reading Done
+	   [29] Init Done
+Erase SRAM DONE
+User requested: 10000000 real frequency is 10000000
+JEDEC ID: 0xef4016
+Detected: Winbond W25Q32 64 sectors size: 32Mb
+JEDEC ID: 0xef4016
+Detected: Winbond W25Q32 64 sectors size: 32Mb
+RDSR : 0x00
+WIP  : 0
+WEL  : 0
+BP   : 0
+TB   : 0
+SRWD : 0
+00200000 00000000 00000000 00
+start addr: 00200000, end_addr: 002f0000
+Done
+Done
+Verifying write (May take time)
+Done
+Writing the Game Boy / Game Boy Color FPGA core. This can take several attempts; keep USB and power connected.
+FPGA write at 0x000000, attempt 1 of 12…
+write to flash
+User requested: 6000000 real frequency is 6000000
+Parse file Parse /Applications/Magic-Trick-Installer.app/Contents/Frameworks/firmware/magic-trick-gb-gbc.fs: 
+Done
+DONE
+User requested: 2500000 real frequency is 2500000
+after program flash: displayReadReg 36004660
+	   [ 5] Memory Erase
+	   [ 6] Preamble
+	   [ 9] auto_boot_1st_fail
+	   [10] Non-JTAG configuration is active
+	   [14] Security Final
+	[24:23] CPU Bus Width: no BWD pattern is detected
+	[26:25] Retry time sync pattern detect: no "sync pattern" is found after three times detection
+	   [28] OTP Reading Done
+	   [29] Init Done
+Erase SRAM DONE
+User requested: 10000000 real frequency is 10000000
+JEDEC ID: 0xef4016
+Detected: Winbond W25Q32 64 sectors size: 32Mb
+JEDEC ID: 0xef4016
+Detected: Winbond W25Q32 64 sectors size: 32Mb
+RDSR : 0x00
+WIP  : 0
+WEL  : 0
+BP   : 0
+TB   : 0
+SRWD : 0
+00000000 00000000 00000000 00
+start addr: 00000000, end_addr: 000f0000
+Done
+Done
+Verifying write (May take time)
+Done
+Restarting the FPGA before writing to the MCU again.
+User requested: 6000000 real frequency is 6000000
+esptool.py v4.13.0
+Serial port /dev/cu.usbmodem0123456781
+Connecting.....
+Chip is ESP32-U4WDH (revision v3.1)
+Features: WiFi, BT, Dual Core, 240MHz, Embedded Flash, VRef calibration in efuse, Coding Scheme None
+Crystal is 40MHz
+MAC: 2c:bc:bb:e1:6a:a8
+Uploading stub...
+Running stub...
+Stub running...
+Configuring flash size...
+Flash will be erased from 0x0025f000 to 0x0025ffff...
+Compressed 4096 bytes to 288...
+Writing at 0x0025f000... (100 %)
+Wrote 4096 bytes (288 compressed) at 0x0025f000 in 0.1 seconds (effective 437.9 kbit/s)...
+Hash of data verified.
+Leaving...
+Hard resetting via RTS pin...
+esptool.py v4.13.0
+Serial port /dev/cu.usbmodem0123456781
+Connecting.....
+Chip is ESP32-U4WDH (revision v3.1)
+Features: WiFi, BT, Dual Core, 240MHz, Embedded Flash, VRef calibration in efuse, Coding Scheme None
+Crystal is 40MHz
+MAC: 2c:bc:bb:e1:6a:a8
+Uploading stub...
+Running stub...
+Stub running...
+Configuring flash size...
+Verifying 0x1000 (4096) bytes @ 0x0025f000 in flash against /Users/me/Documents/ModRetro-M64-Chromatic/Blue-bag-backup-mrc/Magic-Trick-backup-20261128-162959-937449/core-record.bin...
+-- verify OK (digest matched)
+Hard resetting via RTS pin...
+Switching the MCU to the new partition layout.
+esptool.py v4.13.0
+Serial port /dev/cu.usbmodem0123456781
+Connecting.....
+Chip is ESP32-U4WDH (revision v3.1)
+Features: WiFi, BT, Dual Core, 240MHz, Embedded Flash, VRef calibration in efuse, Coding Scheme None
+Crystal is 40MHz
+MAC: 2c:bc:bb:e1:6a:a8
+Uploading stub...
+Running stub...
+Stub running...
+Configuring flash size...
+Flash will be erased from 0x00008000 to 0x00008fff...
+Compressed 3072 bytes to 105...
+Writing at 0x00008000... (100 %)
+Wrote 3072 bytes (105 compressed) at 0x00008000 in 0.1 seconds (effective 402.7 kbit/s)...
+Hash of data verified.
+Leaving...
+Hard resetting via RTS pin...
+esptool.py v4.13.0
+Serial port /dev/cu.usbmodem0123456781
+Connecting....
+Chip is ESP32-U4WDH (revision v3.1)
+Features: WiFi, BT, Dual Core, 240MHz, Embedded Flash, VRef calibration in efuse, Coding Scheme None
+Crystal is 40MHz
+MAC: 2c:bc:bb:e1:6a:a8
+Uploading stub...
+Running stub...
+Stub running...
+Configuring flash size...
+Verifying 0xc00 (3072) bytes @ 0x00008000 in flash against /Applications/Magic-Trick-Installer.app/Contents/Frameworks/firmware/partition-table-three-systems.bin...
+-- verify OK (digest matched)
+Hard resetting via RTS pin...
+All images verified. Restarting and checking versions…
+User requested: 6000000 real frequency is 6000000
+Magic Trick 1.0.0-beta.12 is installed. Turn the Chromatic off and on once. Backup: /Users/me/Documents/ModRetro-M64-Chromatic/Blue-bag-backup-mrc/Magic-Trick-backup-20261128-162959-937449

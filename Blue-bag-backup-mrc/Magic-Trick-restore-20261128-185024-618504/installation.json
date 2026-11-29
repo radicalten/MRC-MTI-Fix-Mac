@@ -1,0 +1,9 @@
+{
+  "operation": "restore",
+  "release": "1.0.0-beta.12",
+  "installer": "1.0.0-beta.18+macfix.1",
+  "backup_file": "/Users/me/Documents/ModRetro-M64-Chromatic/Blue-bag-backup-mrc/Magic-Trick-backup-20261128-162959-937449/mcu-backup.bin",
+  "restoring_app": "0.13.4",
+  "stage": "complete",
+  "fpga_attempts": 2
+}
